@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "tsx src/server.ts",
     "build": "tsc",
+    "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test test/*.test.ts",
     "test:browser": "node scripts/browser-smoke.mjs",
@@ -21,13 +22,17 @@
     "multer": "^2.0.2"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.65.2",
     "@types/express": "^5.0.3",
     "@types/multer": "^2.0.0",
     "@types/node": "^22.15.30",
     "@types/supertest": "^6.0.3",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
     "supertest": "^7.1.1",
     "tsx": "^4.19.4",
-    "typescript": "^5.8.3"
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.74.0"
   }
 }
