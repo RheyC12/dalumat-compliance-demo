@@ -1,0 +1,33 @@
+# Dependencies and build outputs
+node_modules/
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Local databases, private inputs and exports
+.data/
+data/private/
+uploads/
+backups/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.dump
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
