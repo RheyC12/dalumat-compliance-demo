@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14293f">
+  <title>Dalumat | Compliance Demo</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="login" class="login-wrap">
+    <form id="login-form" class="login-card">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">D</span><span>DALUMAT<small>PORTFOLIO DEMO</small></span></div>
+      <h1>Evidence, with context.</h1>
+      <p>A synthetic controls review workspace for a local portfolio demonstration.</p>
+      <label for="username">Demo account</label>
+      <input id="username" name="username" autocomplete="username" required>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required>
+      <button class="primary" type="submit">Sign in</button>
+      <p class="demo-accounts"><b>Reviewer</b> reviewer / Demo-review-2026!<br><b>Client</b> client / Demo-client-2026!</p>
+      <div id="login-error" role="alert" aria-live="polite"></div>
+      <p class="synthetic-note">Synthetic data only · Not a certified compliance service</p>
+    </form>
+  </div>
+
+  <div id="app" class="shell hidden">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">D</span><span>DALUMAT<small>PORTFOLIO DEMO</small></span></div>
+      <div class="tenant"><span class="tenant-dot" aria-hidden="true"></span><span id="tenant-name">Synthetic organization</span></div>
+      <nav aria-label="Main navigation">
+        <button class="nav active" data-view="overview" aria-label="Overview" title="Overview">◫ <span>Overview</span></button>
+        <button class="nav" data-view="requests" aria-label="Evidence requests" title="Evidence requests">▤ <span>Evidence requests</span></button>
+        <button class="nav" data-view="findings" aria-label="Findings and reports" title="Findings and reports">◇ <span>Findings & reports</span></button>
+        <button class="nav" data-view="access" aria-label="Access reconciliation" title="Access reconciliation">⇄ <span>Access reconciliation</span></button>
+      </nav>
+      <div class="sidebar-foot">SYNTHETIC PORTFOLIO ENVIRONMENT<button id="logout" type="button">Sign out ↗</button></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><span class="eyebrow">ASSURANCE WORKSPACE</span><h1 id="page-title">Overview</h1></div>
+        <div class="top-actions"><label id="assessment-picker" class="assessment-picker" hidden>Assessment<select id="assessment-select" aria-label="Select assessment"></select></label><div id="user-pill" class="user-pill"></div></div>
+      </header>
+      <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+      <section id="content" aria-live="polite"></section>
+      <footer>Dalumat Compliance Demo <span>•</span> Synthetic data only <span>•</span> Not a certified compliance service</footer>
+    </main>
+  </div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
